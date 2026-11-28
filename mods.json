@@ -3,7 +3,7 @@
   "mods": [
     {
       "id": "COMI_FLAC_Music",
-      "name": "COMI_FLAC_Music",
+      "name": "FLAC Soundtrack [BYOF]",
       "category": "Music",
       "version": "1.0.0",
       "description": "",
@@ -13,7 +13,7 @@
     },
     {
       "id": "UpscaledBackgrounds",
-      "name": "Upscaled Backgrounds",
+      "name": "Upscaled Backgrounds [BYOF]",
       "category": "Hi-res",
       "version": "1.0.0",
       "description": "The structure of a 4x hi-res backgrounds mod, with no pictures: 84 room backgrounds and 11 full-screen object images. Bring your own upscaled set and sort it in with mprobe backgrounds; the guide is on the MMUCS wiki (Upscaled Backgrounds).",
@@ -23,7 +23,7 @@
     },
     {
       "id": "WideScreenMod",
-      "name": "Widescreen",
+      "name": "Widescreen [BYOF]",
       "category": "Widescreen, Images",
       "version": "1.1.0",
       "description": "Plays the game in 16:9: wide rooms fill the screen beside the original 640\u00D7480 view, and the camera keeps the whole picture in the room. Switch it off for the original 4:3.",
