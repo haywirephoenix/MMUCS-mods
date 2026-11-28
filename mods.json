@@ -13,13 +13,13 @@
     },
     {
       "id": "WideScreenMod",
-      "name": "WideScreenMod",
-      "category": "Images",
-      "version": "1.0.0",
-      "description": "",
-      "zip": "zips/WideScreenMod-1.0.0.zip",
-      "sha256": "1ef7b700cf1184fe497cc964959d45ae40427d636cfce0cfd0c1f9afdbbbee7e",
-      "size": 114845
+      "name": "Widescreen",
+      "category": "Widescreen, Images",
+      "version": "1.1.0",
+      "description": "Plays the game in 16:9: wide rooms fill the screen beside the original 640\u00D7480 view, and the camera keeps the whole picture in the room. Switch it off for the original 4:3.",
+      "zip": "zips/WideScreenMod-1.1.0.zip",
+      "sha256": "f406c233037baaf8c45d29e43595511413466cd0c5bd99da5037607bfa44e298",
+      "size": 1303
     }
   ]
 }
