@@ -12,6 +12,16 @@
       "size": 6475
     },
     {
+      "id": "UpscaledBackgrounds",
+      "name": "Upscaled Backgrounds",
+      "category": "Hi-res",
+      "version": "1.0.0",
+      "description": "The structure of a 4x hi-res backgrounds mod, with no pictures: 84 room backgrounds and 11 full-screen object images. Bring your own upscaled set and sort it in with mprobe backgrounds; the guide is on the MMUCS wiki (Upscaled Backgrounds).",
+      "zip": "zips/UpscaledBackgrounds-1.0.0.zip",
+      "sha256": "e4c2f5e31f0c97bf3ca719ab995372272f5b4fdbb962fae93ff6a9d077590a5f",
+      "size": 2238
+    },
+    {
       "id": "WideScreenMod",
       "name": "Widescreen",
       "category": "Widescreen, Images",
