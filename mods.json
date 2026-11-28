@@ -1,4 +1,25 @@
 {
   "name": "MMUCS mods",
-  "mods": []
+  "mods": [
+    {
+      "id": "COMI_FLAC_Music",
+      "name": "COMI_FLAC_Music",
+      "category": "Music",
+      "version": "1.0.0",
+      "description": "",
+      "zip": "zips/COMI_FLAC_Music-1.0.0.zip",
+      "sha256": "31f64f74a56033de5185b340bccd6017e3031a50a4b2aeda036d4790ab6970df",
+      "size": 6475
+    },
+    {
+      "id": "WideScreenMod",
+      "name": "WideScreenMod",
+      "category": "Images",
+      "version": "1.0.0",
+      "description": "",
+      "zip": "zips/WideScreenMod-1.0.0.zip",
+      "sha256": "1ef7b700cf1184fe497cc964959d45ae40427d636cfce0cfd0c1f9afdbbbee7e",
+      "size": 114845
+    }
+  ]
 }
