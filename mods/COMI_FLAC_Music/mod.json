@@ -1,0 +1,1326 @@
+{
+  "enabled": true,
+  "name": "FLAC Soundtrack [BYOF]",
+  "version": "1.0.1",
+  "category": "Music",
+  "description": ["Included is the structure and mapped json required for you to drop", 
+                  "in your sourced FLAC soundtrack. MMUCS will automatically detect it", 
+                  "and play them in place of the soundtrack."],
+  "_comment": [
+    "Which game tracks this soundtrack stands in for.",
+    "Keys are the game's track numbers (the export's music/NNNN), with the name for reading;",
+    "values are a file here, or { \"file\": \"...\", \"start\": 0, \"end\": \"2:31\", \"loopStart\": 12.5, \"loopEnd\": \"2:20\", \"loop\": true, \"fadeMs\": 500 }",
+    "with times in the file as seconds or \"m:ss.s\".",
+    "Tracks not listed play the game's own.",
+    "\"mprobe mods\" lists what's mapped and what isn't.",
+    "Matched by mprobe match all: \"score\" is how much of the game's track was found in the file, by how well (0 to 1), \"mode\" whether plain or whitened correlation found more, \"notes\" what it couldn't place; a blank \"file\" wasn't found (\"best\" is the nearest)."
+  ],
+  "tracks": {
+    "1099-Menu": {
+      "file": "01 - The Adventure Continues.flac",
+      "start": "0:00.016",
+      "loopStart": "0:00.948",
+      "loopEnd": "0:25.041",
+      "score": 0.768,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "opening.san start": "02 - Scribing Beneath First Light.flac",
+    "opening.san title": "03 - The Curse of Monkey Island.flac",
+    "opening.san lechuck": "04 - Ye Pining of a Rotten Heart.flac",
+    "2105-Interlude1": {
+      "file": "05 - The Demise of LeChuck.flac",
+      "end": "0:11.555",
+      "score": 0.486,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.131 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "1100-Hold1": {
+      "file": "06 - Bloodnose the Pirate.flac",
+      "start": "0:01.374",
+      "loopStart": "0:18.643",
+      "loopEnd": "2:08.229",
+      "fadeMs": 1000,
+      "score": 0.714,
+      "mode": "whitened"
+    },
+    "1102-Hold2": {
+      "file": "10 - A Cartographer Reformed.flac",
+      "loopStart": "0:18.205",
+      "loopEnd": "2:05.114",
+      "score": 0.966,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:05.477 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1104-Cannon": {
+      "file": "07 - It Must Come Down.flac",
+      "loopStart": "0:01.686",
+      "loopEnd": "1:17.686",
+      "score": 0.736,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.231 after the game's track starts playing (0:04.000), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1103-Waterline2": {
+      "file": "09 - An Arm, a Cutlass, and Murray.flac",
+      "loopStart": "0:18.995",
+      "loopEnd": "2:05.904",
+      "score": 0.931,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:04.687 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "sinkship.san": "11 - Taste Cold Steel.flac",
+    "1105-Treasure": {
+      "file": "11 - Taste Cold Steel.flac",
+      "start": "0:44.313",
+      "loopStart": "0:47.605",
+      "loopEnd": "1:37.605",
+      "score": 0.937,
+      "mode": "whitened"
+    },
+    "1219-Pre-Map": {
+      "file": "",
+      "score": 0.107,
+      "best": "15 - Elaine's Third.flac"
+    },
+    "curserng.san": "12 - A Diamond to be Treasured.flac",
+    "2200-Interlude2": {
+      "file": "13 - The Curse Gets Worse.flac",
+      "score": 0.666,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.499 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "1201-Pre-Fort": {
+      "file": "14 - Welcome to Plunder Island.flac",
+      "loopStart": "0:10.110",
+      "loopEnd": "1:10.110",
+      "score": 0.708,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:04.890 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1202-PreVoo Out": {
+      "file": "16 - The International Ship of Mojo.flac",
+      "start": "0:03.016",
+      "loopStart": "0:05.724",
+      "score": 0.874,
+      "mode": "plain",
+      "notes": [
+        "the loop's end (1:10.708 in the game) isn't found in the file"
+      ]
+    },
+    "1203-PreVoo In": {
+      "file": "16 - The International Ship of Mojo.flac",
+      "start": "1:08.028",
+      "loopStart": "1:10.737",
+      "score": 0.836,
+      "mode": "plain",
+      "notes": [
+        "the loop's end (1:10.708 in the game) isn't found in the file"
+      ]
+    },
+    "1204-PreVoo Lady": {
+      "file": "16 - The International Ship of Mojo.flac",
+      "start": "2:13.002",
+      "loopStart": "2:15.710",
+      "loopEnd": "3:20.710",
+      "score": 0.913,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "2210-Kidnapped": {
+      "file": "19 - To Danjer Cove She Goes.flac",
+      "end": "0:27.852",
+      "score": 0.853,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.314 after the game's track starts playing (0:00.812), so it plays from the file's start",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "1215-Voodoo Lady": {
+      "file": "18 - The Voodoo Lady.flac",
+      "loopStart": "0:17.637",
+      "loopEnd": "1:57.852",
+      "fadeMs": 240,
+      "score": 0.894,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.315 after the game's track starts playing (0:05.401), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1210-Voodoo In": {
+      "file": "17 - Pull Tongue for Service.flac",
+      "start": "1:29.441",
+      "loopStart": "1:37.947",
+      "loopEnd": "2:20.425",
+      "score": 0.885,
+      "mode": "whitened",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1220-Plunder Map": {
+      "file": "15 - Elaine's Third.flac",
+      "loopStart": "0:16.843",
+      "end": "1:30.453",
+      "loopEnd": "1:16.843",
+      "score": 0.917,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.157 after the game's track starts playing (0:05.812), so it plays from the file's start"
+      ]
+    },
+    "1259-Pre-Town": {
+      "file": "",
+      "score": 0.093,
+      "best": "76 - The Rollercoaster of Death.flac"
+    },
+    "1260-Town": {
+      "file": "20 - Bottomless Mug Special.flac",
+      "start": "0:00.509",
+      "loopStart": "0:06.799",
+      "loopEnd": "1:17.445",
+      "score": 0.818,
+      "mode": "whitened"
+    },
+    "2232-Arrive Barber": {
+      "file": "23 - Reserving a Seat.flac",
+      "end": "0:38.962",
+      "score": 0.731,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.393 after the game's track starts playing (0:01.395), so it plays from the file's start",
+        "the file has the game's track only as far as 0:40.750 of it (its \"_end\" is at 0:46.330), so it ends there, at 0:38.962",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "1285-Barber Shop": {
+      "file": "26 - Three Barbers and a Captain.flac",
+      "loopStart": "0:00.646",
+      "end": "2:18.203",
+      "loopEnd": "1:50.341",
+      "score": 0.888,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.309 after the game's track starts playing (0:04.449), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2235-Shave Head": {
+      "file": "23 - Reserving a Seat.flac",
+      "start": "0:36.243",
+      "loopStart": "0:43.628",
+      "loopEnd": "1:01.399",
+      "score": 0.894,
+      "mode": "whitened",
+      "notes": [
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1280-Chicken Shop": {
+      "file": "22 - Tasty Buttery Biscuits.flac",
+      "loopStart": "0:43.684",
+      "loopEnd": "1:24.947",
+      "score": 0.934,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.193 after the game's track starts playing (0:01.526), so it plays from the file's start"
+      ]
+    },
+    "1264-Pre-Meadow": {
+      "file": "",
+      "score": 0.086,
+      "best": "24 - Identification Required.flac"
+    },
+    "1265-Meadow": {
+      "file": "21 - A Serene Hillock.flac",
+      "start": "0:00.640",
+      "loopStart": "0:02.262",
+      "loopEnd": "1:18.478",
+      "score": 0.894,
+      "mode": "whitened"
+    },
+    "1266-Meadow Amb": {
+      "file": "",
+      "score": 0.16,
+      "best": "68 - A Rabbit and a Duck.flac"
+    },
+    "2260-Blow Up Tree": {
+      "file": "28 - Rubber Tree.flac",
+      "loopStart": "0:01.017",
+      "end": "0:22.457",
+      "loopEnd": "0:05.017",
+      "score": 0.813,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:01.692 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2250-Caber Win": {
+      "file": "28 - Rubber Tree.flac",
+      "start": "0:21.045",
+      "score": 0.992,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2245-Caber Lose": {
+      "file": "",
+      "score": 0.137,
+      "best": "28 - Rubber Tree.flac"
+    },
+    "1235-Quicksand": {
+      "file": "30 - Going Down.flac",
+      "start": "0:01.089",
+      "loopStart": "0:09.178",
+      "loopEnd": "1:11.486",
+      "fadeMs": 300,
+      "score": 0.669,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1225-Beach Club": {
+      "file": "25 - Brimstone Beach Club.flac",
+      "start": "0:00.378",
+      "loopStart": "0:29.930",
+      "loopEnd": "2:01.311",
+      "score": 0.908,
+      "mode": "whitened"
+    },
+    "1240-Danger Beach": {
+      "file": "32 - Beached Rowboat.flac",
+      "loopStart": "0:07.761",
+      "loopEnd": "1:12.761",
+      "fadeMs": 300,
+      "score": 0.823,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.343 after the game's track starts playing (0:05.604), so it plays from the file's start"
+      ]
+    },
+    "1245-Row Boat": {
+      "file": "34 - Crossing the Cove.flac",
+      "start": "0:00.049",
+      "loopStart": "0:02.837",
+      "loopEnd": "0:28.854",
+      "fadeMs": 400,
+      "score": 0.713,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1247-Alongside": {
+      "file": "35 - The Sea Cucumber.flac",
+      "loopStart": "0:01.043",
+      "loopEnd": "0:53.423",
+      "fadeMs": 200,
+      "score": 0.802,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.571 after the game's track starts playing (0:03.954), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1250-Chimp Boat": {
+      "file": "35 - The Sea Cucumber.flac",
+      "start": "1:03.042",
+      "loopStart": "1:11.835",
+      "loopEnd": "2:04.950",
+      "score": 0.876,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1255-Mr Fossey": {
+      "file": "35 - The Sea Cucumber.flac",
+      "start": "2:12.728",
+      "loopStart": "2:26.556",
+      "loopEnd": "3:05.931",
+      "score": 0.808,
+      "mode": "whitened",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "2275-Monkeys": {
+      "file": "35 - The Sea Cucumber.flac",
+      "start": "3:07.827",
+      "loopStart": "3:16.209",
+      "fadeMs": 300,
+      "score": 0.719,
+      "mode": "plain",
+      "notes": [
+        "the loop's end (1:05.133 in the game) isn't found in the file",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2285-Sharks": {
+      "file": "35 - The Sea Cucumber.flac",
+      "start": "4:14.495",
+      "end": "4:26.016",
+      "score": 0.91,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "1415-Lighthouse": {
+      "file": "52 - Whispers of the Lighthouse.flac",
+      "start": "0:01.504",
+      "loopStart": "1:53.692",
+      "loopEnd": "3:14.692",
+      "score": 0.954,
+      "mode": "whitened",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1447-Goodsoup": {
+      "file": "58 - The Goodsoup Hotel.flac",
+      "loopStart": "1:57.644",
+      "loopEnd": "3:25.144",
+      "score": 0.638,
+      "mode": "plain",
+      "notes": [
+        "the start (0:07.266 in the game) isn't found in the file",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1450-Windmill": {
+      "file": "55 - Western Windmill.flac",
+      "loopStart": "1:51.596",
+      "loopEnd": "3:12.596",
+      "score": 0.921,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.592 after the game's track starts playing (0:07.812), so it plays from the file's start"
+      ]
+    },
+    "1460-Crypt": {
+      "file": "62 - Goodsoup Family Crypt.flac",
+      "start": "0:00.475",
+      "loopStart": "0:05.732",
+      "loopEnd": "1:39.766",
+      "score": 0.96,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1477-Stan": {
+      "file": "60 - Stan the Man.flac",
+      "loopStart": "0:10.840",
+      "loopEnd": "0:40.153",
+      "score": 0.814,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.248 after the game's track starts playing (0:03.397), so it plays from the file's start"
+      ]
+    },
+    "2311-Song": {
+      "file": "41 - A Pirate I Was Meant to Be.flac",
+      "start": "0:30.924",
+      "end": "5:03.561",
+      "loopStart": "0:46.992",
+      "loopEnd": "0:58.242",
+      "score": 0.995,
+      "mode": "whitened",
+      "notes": [
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1101-Waterline1": {
+      "file": "08 - The Death Starfish.flac",
+      "loopStart": "0:17.564",
+      "loopEnd": "2:07.151",
+      "fadeMs": 1000,
+      "score": 0.562,
+      "mode": "whitened",
+      "notes": [
+        "the start (0:04.758 in the game) isn't found in the file",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1200-Fort Base": {
+      "file": "14 - Welcome to Plunder Island.flac",
+      "loopStart": "0:10.110",
+      "loopEnd": "1:10.110",
+      "score": 0.762,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:04.890 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1205-Voodoo Out": {
+      "file": "17 - Pull Tongue for Service.flac",
+      "start": "0:00.387",
+      "loopStart": "0:35.232",
+      "loopEnd": "1:30.265",
+      "score": 0.855,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1222-Pre-Cabana": {
+      "file": "",
+      "score": 0.098,
+      "best": "11 - Taste Cold Steel.flac"
+    },
+    "1223-Cabana": {
+      "file": "24 - Identification Required.flac",
+      "loopStart": "0:08.227",
+      "loopEnd": "1:04.477",
+      "score": 0.887,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.210 after the game's track starts playing (0:05.449), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1224-Post-Cabana": {
+      "file": "25 - Brimstone Beach Club.flac",
+      "start": "0:00.341",
+      "loopStart": "0:29.893",
+      "loopEnd": "2:01.274",
+      "score": 0.442,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1230-Cliff": {
+      "file": "29 - Becoming Snake Fodder.flac",
+      "start": "0:00.032",
+      "loopStart": "0:05.393",
+      "score": 0.723,
+      "mode": "whitened",
+      "notes": [
+        "the loop's end (0:39.111 in the game) isn't found in the file"
+      ]
+    },
+    "1232-Belly": {
+      "file": "29 - Becoming Snake Fodder.flac",
+      "start": "0:33.076",
+      "loopStart": "0:44.249",
+      "loopEnd": "2:20.993",
+      "fadeMs": 300,
+      "score": 0.827,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1270-Wardrobe-Pre": {
+      "file": "36 - A Piratey Show.flac",
+      "loopStart": "0:03.464",
+      "score": 0.514,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.474 after the game's track starts playing (0:02.124), so it plays from the file's start",
+        "the loop's end (1:05.000 in the game) isn't found in the file"
+      ]
+    },
+    "1272-Pre-Show": {
+      "file": "36 - A Piratey Show.flac",
+      "loopStart": "0:03.465",
+      "loopEnd": "1:02.403",
+      "score": 0.888,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.473 after the game's track starts playing (0:02.124), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1274-Wardrobe-Show": {
+      "file": "36 - A Piratey Show.flac",
+      "start": "1:02.160",
+      "loopStart": "1:15.632",
+      "loopEnd": "2:32.966",
+      "score": 0.652,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1276-Show": {
+      "file": "36 - A Piratey Show.flac",
+      "start": "1:02.161",
+      "loopStart": "1:15.633",
+      "loopEnd": "2:32.966",
+      "score": 0.913,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1277-Wardrobe-Jug": {
+      "file": "36 - A Piratey Show.flac",
+      "start": "2:36.475",
+      "loopStart": "2:50.394",
+      "loopEnd": "3:30.392",
+      "score": 0.487,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1278-Juggling": {
+      "file": "36 - A Piratey Show.flac",
+      "start": "2:36.476",
+      "loopStart": "2:50.392",
+      "loopEnd": "3:30.392",
+      "score": 0.934,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1279-Post-Show": {
+      "file": "",
+      "score": 0.156,
+      "best": "68 - A Rabbit and a Duck.flac"
+    },
+    "1286-Van Helgen": {
+      "file": "31 - Back for a Quick Snip.flac",
+      "start": "2:03.726",
+      "loopStart": "2:04.680",
+      "loopEnd": "3:54.375",
+      "score": 0.978,
+      "mode": "whitened",
+      "notes": [
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1287-Bill": {
+      "file": "26 - Three Barbers and a Captain.flac",
+      "start": "2:04.563",
+      "end": "4:23.075",
+      "loopStart": "2:05.518",
+      "loopEnd": "3:55.213",
+      "score": 0.916,
+      "mode": "plain",
+      "notes": [
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1288-Haggis": {
+      "file": "31 - Back for a Quick Snip.flac",
+      "loopStart": "2:04.680",
+      "end": "2:17.337",
+      "loopEnd": "1:49.474",
+      "score": 0.955,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:01.175 after the game's track starts playing (0:04.449), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1289-Rottingham": {
+      "file": "26 - Three Barbers and a Captain.flac",
+      "start": "4:09.498",
+      "loopStart": "4:10.452",
+      "loopEnd": "6:00.147",
+      "score": 0.991,
+      "mode": "whitened",
+      "notes": [
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1305-Deck": {
+      "file": "39 - All Hands on Deck.flac",
+      "loopStart": "0:12.103",
+      "loopEnd": "0:47.348",
+      "score": 0.848,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.239 after the game's track starts playing (0:01.014), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1310-Combat Map": {
+      "file": "42 - Chartering Destiny.flac",
+      "loopStart": "0:06.204",
+      "loopEnd": "0:51.204",
+      "score": 0.85,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.124 after the game's track starts playing (0:03.398), so it plays from the file's start"
+      ]
+    },
+    "1320-Ship Combat": {
+      "file": "43 - Unleash the Cannons.flac",
+      "loopStart": "0:05.270",
+      "loopEnd": "1:17.890",
+      "score": 0.842,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.075 after the game's track starts playing (0:03.310), so it plays from the file's start"
+      ]
+    },
+    "1325-Swordfight": {
+      "file": "44 - Mildly Fearsome Pirates.flac",
+      "loopStart": "0:09.763",
+      "loopEnd": "0:47.657",
+      "score": 0.828,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.266 after the game's track starts playing (0:03.103), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1327-Sword Rott": {
+      "file": "47 - Guybrush the Mighty.flac",
+      "loopStart": "0:09.776",
+      "loopEnd": "0:47.671",
+      "score": 0.764,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.252 after the game's track starts playing (0:03.103), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1330-Town Edge": {
+      "file": "45 - Kenny's Cannons.flac",
+      "start": "0:00.469",
+      "loopStart": "0:06.759",
+      "loopEnd": "1:17.405",
+      "score": 0.825,
+      "mode": "plain"
+    },
+    "1335-Sword Lose": {
+      "file": "46 - Really Fearsome Pirates.flac",
+      "start": "1:39.191",
+      "end": "1:58.670",
+      "loopStart": "1:45.309",
+      "loopEnd": "1:54.503",
+      "score": 0.967,
+      "mode": "plain"
+    },
+    "1340-Sword Win": {
+      "file": "44 - Mildly Fearsome Pirates.flac",
+      "start": "2:20.740",
+      "end": "2:40.117",
+      "loopStart": "2:28.240",
+      "loopEnd": "2:37.713",
+      "score": 0.917,
+      "mode": "plain"
+    },
+    "1345-Get Map": {
+      "file": "47 - Guybrush the Mighty.flac",
+      "start": "0:49.578",
+      "end": "1:09.250",
+      "loopStart": "0:57.078",
+      "loopEnd": "1:06.552",
+      "score": 0.925,
+      "mode": "plain"
+    },
+    "1400-Wreck Beach": {
+      "file": "50 - Mutiny on the Shore.flac",
+      "loopEnd": "0:40.440",
+      "end": "0:51.857",
+      "score": 0.906,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.150 after the game's track starts playing (0:02.837), so it plays from the file's start",
+        "the loop's start (0:02.978 in the game) isn't found in the file"
+      ]
+    },
+    "1405-Blood Map": {
+      "file": "51 - A Forgotten Island.flac",
+      "loopStart": "1:52.005",
+      "loopEnd": "3:13.005",
+      "score": 0.943,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.183 after the game's track starts playing (0:07.812), so it plays from the file's start"
+      ]
+    },
+    "1410-Clearing": {
+      "file": "54 - Imprisoned in Riches.flac",
+      "start": "0:00.002",
+      "loopStart": "0:17.930",
+      "loopEnd": "1:05.930",
+      "score": 0.878,
+      "mode": "plain"
+    },
+    "1420-Village": {
+      "file": "53 - Lemonhead's Domain.flac",
+      "loopStart": "0:16.034",
+      "loopEnd": "1:28.002",
+      "score": 0.551,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.071 after the game's track starts playing (0:05.812), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1423-Volcano": {
+      "file": "53 - Lemonhead's Domain.flac",
+      "start": "2:58.915",
+      "loopStart": "3:15.020",
+      "loopEnd": "4:26.989",
+      "score": 0.865,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1425-Altar": {
+      "file": "53 - Lemonhead's Domain.flac",
+      "start": "1:30.917",
+      "loopStart": "1:47.022",
+      "score": 0.495,
+      "mode": "plain",
+      "notes": [
+        "the loop's end (1:33.885 in the game) isn't found in the file"
+      ]
+    },
+    "1430-Hotel Out": {
+      "file": "56 - Tiki Lights and Cheese.flac",
+      "start": "0:00.014",
+      "loopStart": "0:05.220",
+      "loopEnd": "1:12.792",
+      "score": 0.851,
+      "mode": "plain"
+    },
+    "1435-Hotel Bar": {
+      "file": "58 - The Goodsoup Hotel.flac",
+      "loopStart": "0:13.653",
+      "loopEnd": "1:41.153",
+      "score": 0.652,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.097 after the game's track starts playing (0:07.266), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1440-Hotel In": {
+      "file": "58 - The Goodsoup Hotel.flac",
+      "start": "5:18.785",
+      "loopStart": "5:32.535",
+      "loopEnd": "7:00.035",
+      "score": 0.939,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1445-Tarot Lady": {
+      "file": "58 - The Goodsoup Hotel.flac",
+      "loopStart": "3:48.802",
+      "score": 0.232,
+      "mode": "plain",
+      "notes": [
+        "the start (0:07.266 in the game) isn't found in the file",
+        "the loop's end (1:48.516 in the game) isn't found in the file"
+      ]
+    },
+    "1448-Guest Room": {
+      "file": "",
+      "score": 0.212,
+      "best": "61 - Old Blind Pew.flac"
+    },
+    "1455-Cemetary": {
+      "file": "61 - Old Blind Pew.flac",
+      "loopStart": "0:05.465",
+      "end": "2:05.251",
+      "loopEnd": "1:52.833",
+      "score": 0.966,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.061 after the game's track starts playing (0:06.020), so it plays from the file's start"
+      ]
+    },
+    "1463-Gravedigger": {
+      "file": "62 - Goodsoup Family Crypt.flac",
+      "loopStart": "0:05.732",
+      "loopEnd": "1:39.766",
+      "score": 0.637,
+      "mode": "whitened",
+      "notes": [
+        "the start (0:03.812 in the game) isn't found in the file",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1465-Monkey1": {
+      "file": "63 - Insert Disk 23.flac",
+      "start": "0:00.016",
+      "end": "0:03.350",
+      "loopStart": "0:01.743",
+      "loopEnd": "0:01.742",
+      "score": 0.98,
+      "mode": "plain"
+    },
+    "1475-Stan Dark": {
+      "file": "",
+      "score": 0.145,
+      "best": "68 - A Rabbit and a Duck.flac"
+    },
+    "1480-Egg Beach": {
+      "file": "67 - The Lost Welshman's Port.flac",
+      "start": "0:02.040",
+      "end": "3:27.553",
+      "loopStart": "1:54.228",
+      "loopEnd": "3:15.228",
+      "score": 0.961,
+      "mode": "plain"
+    },
+    "1485-Skull Island": {
+      "file": "68 - A Rabbit and a Duck.flac",
+      "start": "0:09.402",
+      "loopStart": "0:16.402",
+      "loopEnd": "0:53.402",
+      "score": 0.921,
+      "mode": "plain"
+    },
+    "1490-Smugglers": {
+      "file": "70 - Poker for a Diamond.flac",
+      "loopStart": "0:01.965",
+      "loopEnd": "1:28.193",
+      "score": 0.864,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.190 after the game's track starts playing (0:03.024), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1500-Le Talk": {
+      "file": "73 - Laying Down the Score.flac",
+      "start": "0:04.703",
+      "loopStart": "0:12.616",
+      "loopEnd": "1:13.817",
+      "score": 0.719,
+      "mode": "whitened",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1505-Carnival": {
+      "file": "74 - Pint-Sized Pirate.flac",
+      "start": "0:11.562",
+      "loopStart": "0:16.562",
+      "loopEnd": "3:55.562",
+      "score": 0.914,
+      "mode": "plain"
+    },
+    "1511-Hang": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "start": "0:00.000",
+      "end": "1:01.896",
+      "loopStart": "0:01.929",
+      "loopEnd": "0:52.732",
+      "score": 0.652,
+      "mode": "whitened"
+    },
+    "1512-Rum": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "start": "1:25.730",
+      "loopEnd": "2:18.911",
+      "score": 0.386,
+      "mode": "plain",
+      "notes": [
+        "the loop's start (0:05.876 in the game) isn't found in the file",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1513-Torture": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "start": "2:51.920",
+      "loopStart": "2:54.292",
+      "loopEnd": "3:45.095",
+      "score": 0.536,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1514-Snow": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "start": "4:17.329",
+      "loopStart": "4:19.701",
+      "loopEnd": "5:10.504",
+      "score": 0.443,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1520-Carn Amb": {
+      "file": "",
+      "score": 0.051,
+      "best": "74 - Pint-Sized Pirate.flac"
+    },
+    "2225-Drop Balls": {
+      "file": "36 - A Piratey Show.flac",
+      "start": "3:30.293",
+      "end": "3:35.959",
+      "score": 0.94,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2233-Atonal": {
+      "file": "23 - Reserving a Seat.flac",
+      "start": "0:37.951",
+      "end": "0:43.868",
+      "score": 0.474,
+      "mode": "whitened",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2255-Duel": {
+      "file": "",
+      "score": 0.258,
+      "best": "27 - Preparing for War.flac"
+    },
+    "2287-Towel Walk": {
+      "file": "24 - Identification Required.flac",
+      "start": "1:08.054",
+      "end": "1:17.946",
+      "score": 0.992,
+      "mode": "whitened",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2300-To Blood": {
+      "file": "38 - Three Sheets to the Wind.flac",
+      "end": "0:21.413",
+      "score": 0.72,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.067 after the game's track starts playing (0:01.875), so it plays from the file's start",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2301-Interlude3": {
+      "file": "38 - Three Sheets to the Wind.flac",
+      "start": "0:17.948",
+      "end": "0:28.198",
+      "score": 0.672,
+      "mode": "whitened",
+      "notes": [
+        "the file has the game's track only as far as 0:10.250 of it, so it ends there, at 0:28.198",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2302-Rott Attack": {
+      "file": "40 - Rottingham Takes the Map.flac",
+      "loopStart": "0:52.282",
+      "loopEnd": "0:55.439",
+      "score": 0.717,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:01.095 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2336-Riposte Lose": {
+      "file": "46 - Really Fearsome Pirates.flac",
+      "start": "0:49.380",
+      "loopStart": "0:59.216",
+      "loopEnd": "1:37.111",
+      "score": 0.924,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "2337-Riposte Win": {
+      "file": "44 - Mildly Fearsome Pirates.flac",
+      "start": "0:49.603",
+      "end": "1:36.307",
+      "loopStart": "0:55.327",
+      "loopEnd": "1:33.222",
+      "score": 0.925,
+      "mode": "whitened"
+    },
+    "2338-Insult Lose": {
+      "file": "46 - Really Fearsome Pirates.flac",
+      "loopStart": "0:10.762",
+      "loopEnd": "0:48.656",
+      "score": 0.822,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:00.291 after the game's track starts playing (0:01.974), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "2339-Insult Win": {
+      "file": "44 - Mildly Fearsome Pirates.flac",
+      "start": "1:34.570",
+      "end": "2:23.018",
+      "loopStart": "1:41.478",
+      "loopEnd": "2:19.372",
+      "score": 0.893,
+      "mode": "plain"
+    },
+    "2400-Interlude4": {
+      "file": "49 - Thieves, The Bartender, His Aunt And Her Lover.flac",
+      "start": "0:00.016",
+      "score": 0.98,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2408-Fake Credits": {
+      "file": "59 - Death of Threepwood.flac",
+      "start": "0:41.044",
+      "loopStart": "0:55.132",
+      "loopEnd": "1:13.915",
+      "score": 0.936,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "2410-Pass Out": {
+      "file": "59 - Death of Threepwood.flac",
+      "end": "0:41.546",
+      "score": 0.799,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.204 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the file has the game's track only as far as 0:41.750 of it, so it ends there, at 0:41.546",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2414-Ghost Talk": {
+      "file": "65 - Lovers Reunited.flac",
+      "loopStart": "0:10.098",
+      "loopEnd": "1:21.007",
+      "score": 0.839,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:03.140 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2420-Eruption": {
+      "file": "53 - Lemonhead's Domain.flac",
+      "start": "5:03.851",
+      "end": "5:31.614",
+      "score": 0.546,
+      "mode": "plain",
+      "notes": [
+        "the file has the game's track only as far as 0:32.000 of it, so it ends there, at 5:31.614",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2425-Sacrifice": {
+      "file": "53 - Lemonhead's Domain.flac",
+      "loopStart": "4:31.908",
+      "loopEnd": "5:00.708",
+      "score": 0.468,
+      "mode": "whitened",
+      "notes": [
+        "the start (0:00.000 in the game) isn't found in the file",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2430-Scare Digger": {
+      "file": "64 - Murray the Demonic.flac",
+      "start": "0:00.013",
+      "end": "0:30.597",
+      "score": 0.868,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2445-Skull Arrive": {
+      "file": "68 - A Rabbit and a Duck.flac",
+      "end": "0:11.779",
+      "score": 0.52,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.363 after the game's track starts playing (0:02.312), so it plays from the file's start",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2450-Cliff Fall": {
+      "file": "69 - Going Down 2 (Kate Capsize Reprise).flac",
+      "loopStart": "0:01.111",
+      "end": "0:34.986",
+      "loopEnd": "0:14.298",
+      "score": 0.857,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:00.867 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2460-Fight": {
+      "file": "70 - Poker for a Diamond.flac",
+      "start": "1:30.290",
+      "end": "2:00.052",
+      "score": 0.868,
+      "mode": "whitened",
+      "notes": [
+        "the file has the game's track only as far as 0:31.250 of it, so it ends there, at 2:00.052",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2500-Interlude5": {
+      "file": "",
+      "score": 0.0,
+      "best": "49 - Thieves, The Bartender, His Aunt And Her Lover.flac"
+    },
+    "2502-Exit Skycar": {
+      "file": "74 - Pint-Sized Pirate.flac",
+      "start": "0:01.221",
+      "end": "0:10.330",
+      "score": 0.99,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2504-Grow": {
+      "file": "75 - Guybrush Kicks Butt.flac",
+      "loopStart": "0:10.982",
+      "end": "0:22.945",
+      "loopEnd": "0:12.586",
+      "fadeMs": 200,
+      "score": 0.827,
+      "mode": "whitened",
+      "notes": [
+        "the file starts 0:01.018 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2508-Interlude6": {
+      "file": "75 - Guybrush Kicks Butt.flac",
+      "start": "0:22.701",
+      "end": "0:33.200",
+      "score": 0.471,
+      "mode": "plain",
+      "notes": [
+        "the file has the game's track only as far as 0:10.499 of it, so it ends there, at 0:33.200",
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2520-Out": {
+      "file": "79 - Rumour Has It.flac",
+      "start": "0:20.449",
+      "end": "0:26.588",
+      "score": 0.949,
+      "mode": "plain",
+      "notes": [
+        "the game's track doesn't loop back on its own (no hook-0 jump back), so neither does this"
+      ]
+    },
+    "2530-Zap1": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "start": "0:56.518",
+      "loopStart": "1:04.639",
+      "loopEnd": "1:17.880",
+      "fadeMs": 100,
+      "score": 0.418,
+      "mode": "plain",
+      "notes": [
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2540-Zap2": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "loopStart": "2:30.825",
+      "end": "2:53.651",
+      "loopEnd": "2:44.067",
+      "fadeMs": 100,
+      "score": 0.556,
+      "mode": "plain",
+      "notes": [
+        "the start (0:00.000 in the game) isn't found in the file",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2550-Zap3": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "loopStart": "3:56.419",
+      "loopEnd": "4:09.660",
+      "fadeMs": 100,
+      "score": 0.531,
+      "mode": "plain",
+      "notes": [
+        "the start (0:00.000 in the game) isn't found in the file",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's",
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "2560-Zap4": {
+      "file": "76 - The Rollercoaster of Death.flac",
+      "start": "5:14.267",
+      "loopStart": "5:22.388",
+      "loopEnd": "5:35.629",
+      "fadeMs": 100,
+      "score": 0.577,
+      "mode": "whitened",
+      "notes": [
+        "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
+      ]
+    },
+    "1515-Credits (end)": {
+      "file": "78 - Ending Credits.flac",
+      "loopStart": "4:31.269",
+      "loopEnd": "5:33.593",
+      "score": 0.693,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:01.303 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    },
+    "1098-Credits1": {
+      "file": "78 - Ending Credits.flac",
+      "loopStart": "4:31.269",
+      "loopEnd": "5:33.593",
+      "score": 0.693,
+      "mode": "plain",
+      "notes": [
+        "the file starts 0:01.303 after the game's track starts playing (0:00.000), so it plays from the file's start",
+        "the game's tail after the loop isn't next to the loop's end in the file, so the end is left at the file's"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "name": "Widescreen [BYOF]",
+  "version": "1.1.1",
+  "category": "Widescreen, Images",
+  "description": ["Plays the game in 16:9: wide rooms fill the screen beside the original 640×480 view,", 
+                  "and the camera keeps the whole picture in the room. Switch it off for the original 4:3.\n\n",
+                  "Some animations will be clipped unless authored extras are included which are not included in this base."],
+  "widescreen": true
+}
