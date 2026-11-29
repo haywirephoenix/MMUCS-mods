@@ -5,31 +5,31 @@
       "id": "COMI_FLAC_Music",
       "name": "FLAC Soundtrack [BYOF]",
       "category": "Music",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Included is the structure and mapped json required for you to drop in your sourced FLAC soundtrack. MMUCS will automatically detect it and play them in place of the soundtrack.",
-      "zip": "zips/COMI_FLAC_Music-1.0.0.zip",
-      "sha256": "31f64f74a56033de5185b340bccd6017e3031a50a4b2aeda036d4790ab6970df",
-      "size": 6475
+      "zip": "zips/COMI_FLAC_Music-1.0.1.zip",
+      "sha256": "5115d1fd150ae153c5c8a047428e7541e30842f9fad50916775e4089a50d7b15",
+      "size": 7106
     },
     {
       "id": "UpscaledBackgrounds",
       "name": "Upscaled Backgrounds [BYOF]",
       "category": "Hi-res",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "The structure of a 4x hi-res backgrounds mod, with no pictures: 84 room backgrounds and 11 full-screen object images. Bring your own upscaled set and sort it in with mprobe backgrounds; the guide is on the MMUCS wiki (Upscaled Backgrounds).",
-      "zip": "zips/UpscaledBackgrounds-1.0.0.zip",
-      "sha256": "e4c2f5e31f0c97bf3ca719ab995372272f5b4fdbb962fae93ff6a9d077590a5f",
-      "size": 2238
+      "zip": "zips/UpscaledBackgrounds-1.0.1.zip",
+      "sha256": "48ed16aa0d09f1e06b1588c30dcd656dc184028f7b2ffa90d36dc1ea1ac9ca29",
+      "size": 16708
     },
     {
       "id": "WideScreenMod",
       "name": "Widescreen [BYOF]",
       "category": "Widescreen, Images",
-      "version": "1.1.0",
-      "description": "Plays the game in 16:9: wide rooms fill the screen beside the original 640\u00D7480 view, and the camera keeps the whole picture in the room. Switch it off for the original 4:3.",
-      "zip": "zips/WideScreenMod-1.1.0.zip",
-      "sha256": "f406c233037baaf8c45d29e43595511413466cd0c5bd99da5037607bfa44e298",
-      "size": 1303
+      "version": "1.1.1",
+      "description": "Plays the game in 16:9: wide rooms fill the screen beside the original 640×480 view, and the camera keeps the whole picture in the room. Switch it off for the original 4:3.",
+      "zip": "zips/WideScreenMod-1.1.1.zip",
+      "sha256": "2b3ac17173b8d275a25d97229917c1349d6cc8a04b423451394ee0d62e1e198f",
+      "size": 2282
     }
   ]
 }
