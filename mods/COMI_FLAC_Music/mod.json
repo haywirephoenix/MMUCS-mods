@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "name": "FLAC Soundtrack [BYOF]",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "Music",
   "description": ["Included is the structure and mapped json required for you to drop", 
                   "in your sourced FLAC soundtrack. MMUCS will automatically detect it", 
