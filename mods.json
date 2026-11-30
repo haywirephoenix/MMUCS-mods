@@ -32,6 +32,16 @@
       "size": 16728
     },
     {
+      "id": "UpscaledIcons",
+      "name": "Upscaled Icons [BYOF]",
+      "category": "Hi-res",
+      "version": "1.0.1",
+      "description": "The structure of a 4x hi-res icons mod, with no pictures:",
+      "zip": "zips/UpscaledIcons-1.0.1.zip",
+      "sha256": "94dcbb40eb481bfd05fa3279464f9727270c7fb549bc21beae112b0e6a2e5c28",
+      "size": 1160
+    },
+    {
       "id": "WideScreenMod",
       "name": "Widescreen [BYOF]",
       "category": "Widescreen, Images",
