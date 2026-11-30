@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "name": "Upscaled Actors [BYOF]",
+  "version": "1.0.0",
+  "category": "Hi-res",
+  "description": ["The structure of a 4x hi-res costume mod, with no pictures:",
+                  "a folder for each of the game's 473 costumes, in their 71 rooms.",
+                  "Bring your own upscaled cels and drop them in as cel_NNN.png,",
+                  "named and placed as MMUCS's costume export writes them."],
+  "scale": 4
+}
