@@ -31,5 +31,6 @@
       "sha256": "c103acbb1793613be2d7786839abb6fb07f889ce3b7e4761908329563be3672b",
       "size": 2345
     }
-  ]
+  ],
+  "tester": "tester.json.enc"
 }
