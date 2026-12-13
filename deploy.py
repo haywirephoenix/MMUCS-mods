@@ -218,7 +218,7 @@ def pages_url():
 
 
 def wait_for_pages(expect, tester=None):
-    """Polls the live mods.json until it lists each packed mod at its new version, and tester.json.enc until it's the one written."""
+    """Polls the live mods.json until it lists each packed mod as written (its version, zip and listing), and tester.json.enc until it's the one written."""
     base = pages_url()
     if not base:
         print("no GitHub remote: not waiting for Pages")
@@ -226,6 +226,7 @@ def wait_for_pages(expect, tester=None):
     url = base + "mods.json"
     print(f"waiting for {url} (Ctrl+C stops waiting; the push is done)")
     deadline = time.time() + 600
+    written = {m.get("id"): m for m in json.loads(INDEX.read_text(encoding="utf-8")).get("mods", [])}
 
     def fetch(address):
         req = urllib.request.Request(f"{address}?t={int(time.time())}", headers={"Cache-Control": "no-cache"})
@@ -234,8 +235,9 @@ def wait_for_pages(expect, tester=None):
 
     while time.time() < deadline:
         try:
-            live = {m.get("id"): m.get("version") for m in json.loads(fetch(url)).get("mods", [])}
-            behind = {i: v for i, v in expect.items() if live.get(i) != v}
+            live = {m.get("id"): m for m in json.loads(fetch(url)).get("mods", [])}
+            # The whole entry, so a mod replaced at its version (--force) or a listing change is waited for too.
+            behind = {i: v for i, v in expect.items() if live.get(i) != written.get(i)}
             if not behind and tester is not None and fetch(base + TESTER_INDEX.name) != tester:
                 behind = {"tester": ""}
             if not behind:
