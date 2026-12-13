@@ -6,18 +6,13 @@ A 4× hi-res mod for The Curse of Monkey Island, shipped without its pictures. T
 
 ## Filling it
 
-1. Upscale the game's backgrounds 4× (the guide covers an ESRGAN process), or start from an upscaled set you already have. The files can have any names.
-2. Run MMUCS's `mprobe backgrounds` on the folder, from a clone of [MMUCS](https://github.com/haywirephoenix/MMUCS) (it needs the .NET 10 SDK). It matches each image to its room by the picture and writes the files below into this folder:
-
-   ```bash
-   dotnet run --project tools/mprobe -c Release -- --game /path/to/COMI/COMI.LA0 backgrounds /path/to/upscaled --scale 4
-   dotnet run --project tools/mprobe -c Release -- --game /path/to/COMI/COMI.LA0 backgrounds /path/to/upscaled --scale 4 --out /path/to/COMI/_mods/UpscaledBackgrounds
-   ```
-
-   The first command only lists the matches. The second writes them.
-3. Check the result with `mprobe mods`, then turn the mod on in the game window's **Mods** view.
+1. **Upscale in MMUCS:** open the game in MMUCS, then **Window ▸ Modding tools ▸ Backgrounds ▸ Upscale with a model**. Pick an upscaler (Real-ESRGAN, Real-CUGAN, waifu2x, or the built-in xBRZ and Trace), leave the scale at ×4 and the destination at **Default** (this folder), and press **Upscale**. It upscales every room straight from the game and packs the mod.
+2. **Or bring your own set:** upscale the game's backgrounds 4× with your own tools (the guide covers a de-dither and ESRGAN process), or start from a set you already have. The files can have any names. In **Modding tools ▸ Backgrounds**, choose **I have my own upscaled images**, point it at the folder, press **Match** to check where each picture goes, then **Write mod**.
+3. Check the result with **Modding tools ▸ Check mods**, then turn the mod on in the game window's **Mods** view. For a 1080p screen, **Modding tools ▸ Pack ▸ Copy at ×2** makes a smaller copy that loads faster.
 
 Every file is optional: a room without a `background.png` is drawn as the game draws it.
+
+**Updating this mod replaces its folder, pictures and all.** Move your pictures out before you install an update.
 
 ## Files
 

@@ -16,30 +16,30 @@
       "name": "Upscaled Actors [BYOF]",
       "category": "Hi-res",
       "version": "1.0.0",
-      "description": "The structure of a 4x hi-res costume mod, with no pictures: a folder for each of the game's 473 costumes, in their 71 rooms. Bring your own upscaled cels and drop them in as cel_NNN.png, named and placed as MMUCS's costume export writes them.",
+      "description": "The structure of a 4x hi-res costume mod, with no pictures: a folder for each of the game's 473 costumes, in their 71 rooms. Fill it with MMUCS's Modding tools ▸ Actors: upscale the game's cels with a model, or sort in cels you upscaled yourself.",
       "zip": "zips/UpscaledActors-1.0.0.zip",
-      "sha256": "15f5edeb6570ae0414c0471b87b11c433634ac6d1b7e6ed840a609ff8fa7b0fb",
-      "size": 111076
+      "sha256": "e07aaf802c5a1868b5ff2d1ac6560cf3465802141f93dca8d0d7dc779ef5eadb",
+      "size": 111079
     },
     {
       "id": "UpscaledBackgrounds",
       "name": "Upscaled Backgrounds [BYOF]",
       "category": "Hi-res",
       "version": "1.0.2",
-      "description": "The structure of a 4x hi-res backgrounds mod, with no pictures: 84 room backgrounds and 11 full-screen object images. Bring your own upscaled set and sort it in with mprobe backgrounds; the guide is on the MMUCS wiki (Upscaled Backgrounds).",
+      "description": "The structure of a 4x hi-res backgrounds mod, with no pictures: 84 room backgrounds and 11 full-screen object images. Fill it with MMUCS's Modding tools ▸ Backgrounds: upscale the game with a model, or sort in a set you upscaled yourself. The guide is on the MMUCS wiki (Upscaled Backgrounds).",
       "zip": "zips/UpscaledBackgrounds-1.0.2.zip",
-      "sha256": "ff2d7d6d42353e401932f892b4b009920a47cdd6f860330b3c54550edae411cc",
-      "size": 16728
+      "sha256": "cf519de1828346353239d5b7814d69a1bfa1dada885a8c1b1d24b1b23cba0b84",
+      "size": 16913
     },
     {
       "id": "UpscaledIcons",
       "name": "Upscaled Icons [BYOF]",
       "category": "Hi-res",
       "version": "1.0.1",
-      "description": "The structure of a 4x hi-res icons mod, with no pictures:",
+      "description": "The structure of a 4x hi-res icons mod, with no pictures: the inventory icons and cursors. Fill it with MMUCS's Modding tools ▸ Icons, which upscales them with a model of their own.",
       "zip": "zips/UpscaledIcons-1.0.1.zip",
-      "sha256": "94dcbb40eb481bfd05fa3279464f9727270c7fb549bc21beae112b0e6a2e5c28",
-      "size": 1160
+      "sha256": "1550d9ff8aaf47ff0bf3deaa2c9cb4f5797ddb6238edf300bf0e68d7f7c9c3ae",
+      "size": 1249
     },
     {
       "id": "WideScreenMod",

@@ -3,6 +3,8 @@
   "name": "Upscaled Icons [BYOF]",
   "version": "1.0.1",
   "category": "Hi-res",
-  "description": ["The structure of a 4x hi-res icons mod, with no pictures:"],
+  "description": ["The structure of a 4x hi-res icons mod, with no pictures:", 
+                  "the inventory icons and cursors.", 
+                  "Fill it with MMUCS's Modding tools ▸ Icons, which upscales them with a model of their own."],
   "scale": 4
 }

@@ -4,8 +4,8 @@
   "version": "1.0.2",
   "category": "Hi-res",
   "description": ["The structure of a 4x hi-res backgrounds mod, with no pictures:", 
-                  "84 room backgrounds and 11 full-screen object images. ",
-                  "Bring your own upscaled set and sort it in with mprobe backgrounds;", 
-                  "the guide is on the MMUCS wiki (Upscaled Backgrounds)."],
+                  "84 room backgrounds and 11 full-screen object images.", 
+                  "Fill it with MMUCS's Modding tools ▸ Backgrounds: upscale the game with a model,", 
+                  "or sort in a set you upscaled yourself. The guide is on the MMUCS wiki (Upscaled Backgrounds)."],
   "scale": 4
 }
