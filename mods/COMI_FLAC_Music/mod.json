@@ -1,11 +1,13 @@
 {
   "enabled": true,
   "name": "FLAC Soundtrack [BYOF]",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "Music",
-  "description": ["Included is the structure and mapped json required for you to drop", 
-                  "in your sourced FLAC soundtrack. MMUCS will automatically detect it", 
-                  "and play them in place of the soundtrack."],
+  "description": [
+    "Included is the structure and mapped json required for you to drop",
+    "in your sourced FLAC soundtrack. MMUCS will automatically detect it",
+    "and play them in place of the soundtrack."
+  ],
   "_comment": [
     "Which game tracks this soundtrack stands in for.",
     "Keys are the game's track numbers (the export's music/NNNN), with the name for reading;",
@@ -639,13 +641,14 @@
     },
     "1288-Haggis": {
       "file": "31 - Back for a Quick Snip.flac",
-      "loopStart": "2:04.680",
+      "loopStart": "0:00.000",
       "end": "2:17.337",
       "loopEnd": "1:49.474",
       "score": 0.955,
       "mode": "whitened",
       "notes": [
         "the file starts 0:01.175 after the game's track starts playing (0:04.449), so it plays from the file's start",
+        "the loop's start is 0:00.221 before the file starts, so it loops from the file's start",
         "the jumps with a hook (transitions the scripts pick) have no place in a mod's entry"
       ]
     },
@@ -879,11 +882,12 @@
     "1465-Monkey1": {
       "file": "63 - Insert Disk 23.flac",
       "start": "0:00.016",
-      "end": "0:03.350",
-      "loopStart": "0:01.743",
-      "loopEnd": "0:01.742",
+      "loopStart": "0:00.338",
       "score": 0.98,
-      "mode": "plain"
+      "mode": "plain",
+      "notes": [
+        "the file stops 0:01.405 short of the loop's end, where the game's audio comes round again a period of 0:39.790 on, so it loops that period at the file's end"
+      ]
     },
     "1475-Stan Dark": {
       "file": "",

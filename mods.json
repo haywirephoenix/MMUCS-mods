@@ -5,11 +5,11 @@
       "id": "COMI_FLAC_Music",
       "name": "FLAC Soundtrack [BYOF]",
       "category": "Music",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Included is the structure and mapped json required for you to drop in your sourced FLAC soundtrack. MMUCS will automatically detect it and play them in place of the soundtrack.",
-      "zip": "zips/COMI_FLAC_Music-1.0.2.zip",
-      "sha256": "b448cb67224d4b5eddb97502b4e2825759e9f37ee3eaac65c1d6e097b38a41c1",
-      "size": 6942
+      "zip": "zips/COMI_FLAC_Music-1.0.3.zip",
+      "sha256": "c65340cc5f44e2aa0162f930c6ee6530afac2f8e32e18175b8919461575edcdc",
+      "size": 7016
     },
     {
       "id": "UpscaledActors",
