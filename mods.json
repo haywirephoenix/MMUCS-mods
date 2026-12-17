@@ -12,6 +12,16 @@
       "size": 7016
     },
     {
+      "id": "PirateSong",
+      "name": "Pirate Song in Every Language",
+      "category": "Scripts",
+      "version": "1.0.0",
+      "description": "Brings back the pirate song on the Sea Cucumber's deck (Part 1, after the battle with the Rottingham) when the text is in a language other than English. The translated releases leave it out, so this needs no files of its own. The song is sung in English (it's part of the music); Bill's and Haggis's lead-in lines are spoken in the audio language, and the lines show in the text language where its language.tab has them, in English otherwise.",
+      "zip": "zips/PirateSong-1.0.0.zip",
+      "sha256": "874e25e203ec551239029d32d6d45d243cb28a473a92d15c9b9baa1c02863734",
+      "size": 637
+    },
+    {
       "id": "UpscaledActors",
       "name": "Upscaled Actors [BYOF]",
       "category": "Hi-res",

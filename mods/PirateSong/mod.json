@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "name": "Pirate Song in Every Language",
+  "version": "1.0.0",
+  "category": "Scripts",
+  "description": [
+    "Brings back the pirate song on the Sea Cucumber's deck (Part 1, after the battle",
+    "with the Rottingham) when the text is in a language other than English. The",
+    "translated releases leave it out, so this needs no files of its own.",
+    "The song is sung in English (it's part of the music); Bill's and Haggis's",
+    "lead-in lines are spoken in the audio language, and the lines show in the",
+    "text language where its language.tab has them, in English otherwise."
+  ],
+  "_comment": [
+    "A script mod: \"pirate-song\": true has room 52's global script 319 read the language",
+    "variable as English (0), so it plays the lead-in and chains to the song (317 and 316)",
+    "instead of skipping to 315. With the text in English it changes nothing."
+  ],
+  "pirate-song": true
+}
