@@ -15,11 +15,11 @@
       "id": "PirateSong",
       "name": "Pirate Song in Every Language",
       "category": "Scripts",
-      "version": "1.0.1",
-      "description": "Restores the 'A pirate I was meant to be' scene when the text is in a language other than English. The translated releases leave it out, so this needs no files of its own. The song audio is in English, lead-in lines are spoken in the audio language and the lines show in the text language where its language.tab has them.",
-      "zip": "zips/PirateSong-1.0.1.zip",
-      "sha256": "5f4a2fd305c4dad918a6ef9ddd3de8e2bcea14e1a87c725e4375fa8567abbeeb",
-      "size": 569
+      "version": "1.1.0",
+      "description": "Restores the 'A pirate I was meant to be' scene when the text is in a language other than English. The translated releases leave it out, so this needs no files of its own. The song audio is in English, lead-in lines are spoken in the audio language and the lines show in the text language. 23 of the song's lines are in no release's language.tab: the mod gives them in French, Italian and Spanish (machine translations, to be checked by native speakers).",
+      "zip": "zips/PirateSong-1.1.0.zip",
+      "sha256": "8db83940250efdbcc98bc0e449eddd273298055e2767869a81010c065ffaa72b",
+      "size": 2373
     },
     {
       "id": "UpscaledActors",
